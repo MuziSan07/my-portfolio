@@ -14,6 +14,9 @@ export function Contact() {
               <a href={`mailto:${site.email}`} className="font-semibold text-fg underline-offset-4 hover:underline">{site.email}</a>
             </li>
             <li>
+              <a href={site.links.calendar} target="_blank" rel="noopener noreferrer" className="font-semibold text-fg underline-offset-4 hover:underline">Book a 30-minute intro call</a>
+            </li>
+            <li>
               <a href={site.links.upwork} target="_blank" rel="noopener noreferrer" className="hover:text-fg">Hire through Upwork, with escrow and verified reviews</a>
             </li>
             <li>

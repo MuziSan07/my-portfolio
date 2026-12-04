@@ -28,7 +28,7 @@ export const services = [
 ] as const;
 
 export const process = [
-  { step: "01", title: "Call", body: "Thirty minutes. You describe the problem and who it is for. I ask about data, budget and what happens if the model is wrong." },
+  { step: "01", title: "Call", body: "Thirty minutes, booked straight into my calendar. You describe the problem and who it is for. I ask about data, budget and what happens if the model is wrong." },
   { step: "02", title: "Written scope", body: "Within two working days: what gets built, what does not, a fixed price and a date. You sign off before anything starts." },
   { step: "03", title: "Weekly demos", body: "A live link every week. You use the software, not a slide about it, and can redirect while changes are still cheap." },
   { step: "04", title: "Handoff", body: "Repository, deployment, documentation and a recorded walkthrough. Everything is in your accounts, not mine." },

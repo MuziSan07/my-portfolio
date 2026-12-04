@@ -20,7 +20,7 @@ export const site = {
     github: "https://github.com/MuziSan07",
     linkedin: "https://www.linkedin.com/in/alibasit02/",
     fiverr: "https://www.fiverr.com/sellers/alibasit07/",
-    calendar: "https://cal.com/REPLACE_ME/intro",
+    calendar: "https://cal.com/alibasit/30min",
   },
   proof: {
     upworkBadge: "Top Rated on Upwork",
