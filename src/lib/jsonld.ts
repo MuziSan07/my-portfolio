@@ -8,13 +8,40 @@ export function personJsonLd() {
     "@type": "Person",
     "@id": `${site.url}/#person`,
     name: site.name,
+    givenName: site.firstName,
+    familyName: "Basit",
     jobTitle: site.role,
     description: site.tagline,
     url: site.url,
+    image: `${site.url}/ali.jpg`,
     email: `mailto:${site.email}`,
-    address: { "@type": "PostalAddress", addressLocality: "Gilgit", addressCountry: "PK" },
+    address: { "@type": "PostalAddress", addressLocality: "Gilgit", addressRegion: "Gilgit-Baltistan", addressCountry: "PK" },
+    nationality: { "@type": "Country", name: "Pakistan" },
+    worksFor: { "@type": "Organization", name: "Sairow Solutions GB" },
+    alumniOf: { "@type": "CollegeOrUniversity", name: "Virtual University of Pakistan" },
     sameAs: [site.links.github, site.links.linkedin, site.links.upwork, site.links.fiverr],
-    knowsAbout: [...site.keywords, "FastAPI", "Next.js", "Large language models", "Multi-agent systems"],
+    knowsAbout: [...site.keywords, "FastAPI", "Next.js", "Large language models", "Multi-agent systems", "Retrieval-augmented generation"],
+    hasOccupation: {
+      "@type": "Occupation",
+      name: site.role,
+      occupationLocation: { "@type": "Country", name: "Pakistan" },
+      skills: "Python, FastAPI, Next.js, React, TypeScript, Claude API, Ollama, LangChain, Docker",
+    },
+  };
+}
+
+export function websiteJsonLd() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": `${site.url}/#website`,
+    url: site.url,
+    name: site.name,
+    alternateName: ["alibasit.dev", `${site.name} portfolio`],
+    description: site.tagline,
+    inLanguage: "en",
+    publisher: { "@id": `${site.url}/#person` },
+    about: { "@id": `${site.url}/#person` },
   };
 }
 

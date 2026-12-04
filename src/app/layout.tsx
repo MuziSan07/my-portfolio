@@ -6,7 +6,7 @@ import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
 import { JsonLd } from "@/components/JsonLd";
 import { Analytics } from "@vercel/analytics/next";
-import { personJsonLd, serviceJsonLd } from "@/lib/jsonld";
+import { personJsonLd, serviceJsonLd, websiteJsonLd } from "@/lib/jsonld";
 
 const jakarta = Plus_Jakarta_Sans({ variable: "--font-jakarta", subsets: ["latin"], weight: ["400", "500", "600", "700", "800"] });
 
@@ -43,6 +43,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${jakarta.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col">
+        <JsonLd data={websiteJsonLd()} />
         <JsonLd data={personJsonLd()} />
         <JsonLd data={serviceJsonLd()} />
         <Nav />
